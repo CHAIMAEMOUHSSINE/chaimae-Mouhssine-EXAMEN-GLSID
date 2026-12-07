@@ -10,10 +10,10 @@
           <a class="nav-link active" aria-current="page" href="#">Home</a>
         </li>
         <li class="nav-item" *ngIf="keycloakService.getUserRoles().includes('ADMIN') || keycloakService.getUserRoles().includes('USER')">
-          <a class="nav-link" routerLink="/products">Products</a>
+          <a class="nav-link" routerLink="/Beneficiary">Products</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" routerLink="/customers">Customers</a>
+          <a class="nav-link" routerLink="/Transfer">Customers</a>
         </li>
         <li class="nav-item">
           <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
