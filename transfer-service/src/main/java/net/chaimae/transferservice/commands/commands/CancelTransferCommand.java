@@ -1,4 +1,11 @@
 package net.chaimae.transferservice.commands.commands;
 
-public class CancelTransferCommand {
+import org.axonframework.modelling.command.TargetAggregateIdentifier;
+
+public record CancelTransferCommand(
+
+        @TargetAggregateIdentifier
+        String id
+
+) {
 }
